@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "entries": {
+    "mobile": "mobile/index.html",
+    "web": "web/index.html"
+  },
+  "entry": "mobile/index.html",
+  "format": "clcontrol",
+  "id": "org.itg.aurora-box.controller",
+  "interfaces": [
+    "web",
+    "mobile"
+  ],
+  "name": "ITG Aurora Delay",
+  "permissions": [
+    "midi"
+  ],
+  "target": {
+    "appId": "org.itg.aurora-box",
+    "appVersion": "0.1.0",
+    "protocolVersion": 1
+  },
+  "version": 1
+}
