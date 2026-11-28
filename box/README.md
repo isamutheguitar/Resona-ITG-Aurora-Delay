@@ -52,4 +52,5 @@ Configure **MIDI CHANNEL** in **AURORA SETTINGS** (`OMNI` by default, or `CH 1`â
 
 ## Changes
 
+- 0.5.1: Added custom ITG hardware boot splash logo (`itg_splash.h`).
 - 0.5.0: Initial release with classic yellow UI, startup splash screen, `SEL`/`EDT` upper-knob navigation + click-to-save, direct lower-knob `FEEDBACK` + click-to-bypass, and MIDI CC expression mapping.

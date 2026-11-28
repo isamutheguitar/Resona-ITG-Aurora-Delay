@@ -1,7 +1,7 @@
 {
   "name": "ITG Aurora Delay",
   "id": "org.itg.aurora-box",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "api": 1,
   "description": "Dedicated Box App for BANANANA AURORA style feedback pitch-shift delay",
   "kind": "app",

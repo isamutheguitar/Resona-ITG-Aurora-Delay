@@ -13,7 +13,7 @@ Places a PSOLA / dual-tap pitch shifter inside the delay feedback loop alongside
 ```text
 Resona-ITG-Aurora-Delay/
 ├── dsp/       # Sound Module (org.itg.aurora-dsp v0.5.0)
-├── box/       # Companion Box App (org.itg.aurora-box v0.5.0)
+├── box/       # Companion Box App (org.itg.aurora-box v0.5.1)
 └── LICENSE    # GNU General Public License v3.0
 ```
 
