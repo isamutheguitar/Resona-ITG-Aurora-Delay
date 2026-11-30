@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2026 Isamu Sam (isamutheguitar)
+// Copyright (C) 2026 Isamu Sam (isamutheguitar)
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // This program is free software: you can redistribute it and/or modify
@@ -554,13 +554,13 @@ static void draw_main_screen(AppState *st, const resona_ui *ui)
 
     // 4. Footer bar (Y: 154..172)
     ui->rect(ui->ctx, 0, 154, 320, 18, COL_BLACK);
-    if (!st->dsp_ready) {
+    if (!st->dsp_ready && st->dsp_error != RESONA_ERR_UNSUPPORTED) {
         ui->rect(ui->ctx, 2, 155, 316, 16, COL_RED);
         if (st->dsp_error == RESONA_ERR_PACK_AMBIGUOUS) {
             ui->text(ui->ctx, 50, 159, 1, COL_WHITE, "DUPLICATE DSP! DELETE OLD PACK");
         } else if (st->dsp_error == RESONA_ERR_PACK_VERSION) {
             ui->text(ui->ctx, 58, 159, 1, COL_WHITE, "UPDATE ITG AURORA DSP TO 0.5.0");
-        } else if (st->dsp_error == RESONA_ERR_PACK_ID || st->dsp_error == RESONA_ERR_UNSUPPORTED) {
+        } else if (st->dsp_error == RESONA_ERR_PACK_ID) {
             ui->text(ui->ctx, 82, 159, 1, COL_WHITE, "INSTALL ITG AURORA DSP");
         } else {
             st->p->format(buf, sizeof(buf), "DSP ERR: %d", st->dsp_error);

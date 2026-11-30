@@ -1,6 +1,9 @@
 # Resona-ITG-Aurora-Delay
 
-![ITG Aurora Delay Box App](box/images/screen.png)
+<p align="left">
+  <img src="box/images/cover.jpg" alt="ITG Aurora Delay Cover" width="220" />
+  <img src="box/images/screen.png" alt="ITG Aurora Delay Box App" width="409" />
+</p>
 
 Feedback-loop pitch-shift delay **DSP Sound Module** and **Resona Box App** (BANANANA AURORA style) for the **LIVTRA Resona Box**.
 
